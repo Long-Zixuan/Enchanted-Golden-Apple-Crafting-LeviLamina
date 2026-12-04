@@ -1,0 +1,17 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "Enchanted Golden Apple Crafting (Recipe)",
+    "description": "Adds a crafting recipe for the Enchanted Golden Apple.",
+    "uuid": "7b2e5c9a-3f1d-4b8e-9a5c-2d7f1e4b6c8a",
+    "version": [1, 0, 0],
+    "min_engine_version": [1, 21, 0]
+  },
+  "modules": [
+    {
+      "type": "data",
+      "uuid": "a9d4e8f2-6c3b-4a1d-9e7f-5b2c8d3a1f4e",
+      "version": [1, 0, 0]
+    }
+  ]
+}

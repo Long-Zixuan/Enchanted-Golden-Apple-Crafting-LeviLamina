@@ -1,0 +1,17 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "Enchanted Golden Apple Crafting (UI)",
+    "description": "Achievement toast for the mod.",
+    "uuid": "e7a1c2b3-4d5e-6f7a-8b9c-0d1e2f3a4b5c",
+    "version": [1, 0, 0],
+    "min_engine_version": [1, 21, 0]
+  },
+  "modules": [
+    {
+      "type": "resources",
+      "uuid": "f8b2d3c4-5e6f-7a8b-9c0d-1e2f3a4b5c6d",
+      "version": [1, 0, 0]
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+format = 4
+id = "github.com/<your-name>/enchanted-golden-apple-crafting"
+version = "1.0.0"
+
+[info]
+name = "Enchanted Golden Apple Crafting"
+description = "Bring back the Enchanted Golden Apple recipe and grant the '君临天下' achievement on acquiring it."
+tags = ["recipe", "achievement", "crafting"]
+logo = ""
+
+# 客户端模组：由 LeviLauncher 安装到客户端的 mods/ 目录。
+[[variants.""]]
+side = "client"
+platform = "win-x64"
+
+[variants."".deps]
+"github.com/LiteLDev/LeviLamina" = "1.8.0-rc.2"
+
+[[variants."".assets]]
+type = "zip"
+urls = ["https://{{id}}/releases/download/v{{version}}/enchanted-golden-apple-crafting-client-windows-x64.zip"]
+place = [{ src = "enchanted-golden-apple-crafting/", dest = "mods/enchanted-golden-apple-crafting/" }]

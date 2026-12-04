@@ -1,0 +1,31 @@
+# ---- xmake / build outputs ----
+.xmake/
+build/
+bin/
+dist/
+.cache/
+
+# ---- compiled binaries / symbols ----
+*.dll
+*.pdb
+*.lib
+*.exp
+*.obj
+*.o
+*.ilk
+*.map
+
+# ---- IDE / editor ----
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+
+# ---- OS ----
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# ---- local logs / temp ----
+*.log
