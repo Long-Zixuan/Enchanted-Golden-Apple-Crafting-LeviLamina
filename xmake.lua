@@ -8,11 +8,8 @@ option("target_type")
     set_values("server", "client")
 option_end()
 
--- 锁定到客户端 Minecraft 1.21.124 对应的 LeviLamina 1.8.0-rc.2
-add_requires("levilamina 1.8.0-rc.2", {configs = {target_type = get_config("target_type")}})
-
--- 注意：libcurl 8.21.0（LeviLamina 1.8.0 自身依赖链）在 Windows 上有 import-lib 命名 bug，
--- 已通过修改本地 xmake 缓存的 libcurl 包（IMPORT_LIB_SUFFIX 从空改为 _imp）修复。
+-- 锁定到客户端 Minecraft 26.60.5 对应的 LeviLamina 26.60.x
+add_requires("levilamina 26.60.*", {configs = {target_type = get_config("target_type")}})
 
 add_requires("levibuildscript")
 
@@ -21,6 +18,7 @@ if not has_config("vs_runtime") then
 end
 
 target("enchanted-golden-apple-crafting")
+    set_version("2.0.0")
     add_rules("@levibuildscript/linkrule")
     add_rules("@levibuildscript/modpacker")
     if is_plat("windows") then

@@ -1,6 +1,6 @@
 format = 4
 id = "github.com/Long-Zixuan/Enchanted-Golden-Apple-Crafting-LeviLamina"
-version = "1.0.0"
+version = "2.0.0"
 
 [info]
 name = "Enchanted Golden Apple Crafting"
@@ -8,13 +8,13 @@ description = "Bring back the recipe and achievement for Enchanted Golden Apple 
 tags = ["recipe", "achievement", "crafting", "client"]
 logo = "https://raw.githubusercontent.com/Long-Zixuan/Enchanted-Golden-Apple-Crafting-LeviLamina/main/pack_icon.png"
 
-# 客户端模组：由 LeviLauncher 安装到客户端的 mods/ 目录。
+# Client-side mod: installed by LeviLauncher into the instance's mods/ directory.
 [[variants.""]]
 side = "client"
 platform = "win-x64"
 
 [variants."".deps]
-"github.com/LiteLDev/LeviLamina" = "1.8.0-rc.2"
+"github.com/LiteLDev/LeviLamina" = "26.60.*"
 
 [[variants."".assets]]
 type = "zip"
