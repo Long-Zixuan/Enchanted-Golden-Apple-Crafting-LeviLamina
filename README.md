@@ -1,3 +1,4 @@
+![LS](https://cdn.modrinth.com/data/5vV6tCDu/images/0ab34a46d9814be15d35213f5963814f865ed50d.png)
 ## Enchanted Golden Apple Crafting
 
 
