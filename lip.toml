@@ -18,5 +18,5 @@ platform = "win-x64"
 
 [[variants."".assets]]
 type = "zip"
-urls = ["https://{{id}}/releases/download/v{{version}}/Enchanted-Golden-Apple-Crafting-LeviLamina-client-windows-x64.zip"]
+urls = ["https://{{id}}/releases/download/v{{version}}/enchanted-golden-apple-crafting-client-windows-x64.zip"]
 place = [{ src = "enchanted-golden-apple-crafting/", dest = "mods/enchanted-golden-apple-crafting/" }]
