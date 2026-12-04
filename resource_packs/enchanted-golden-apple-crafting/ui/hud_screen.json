@@ -1,0 +1,99 @@
+{
+  "namespace": "hud",
+
+  "egac_toast_fade": {
+    "anim_type": "alpha",
+    "easing": "linear",
+    "from": 1.0,
+    "to": 0.0,
+    "duration": 0.3
+  },
+
+  "egac_toast_wait": {
+    "anim_type": "wait",
+    "duration": 5.0,
+    "next": "@hud.egac_toast_fade"
+  },
+
+  "egac_toast": {
+    "type": "image",
+    "texture": "textures/ui/greyBorder",
+    "size": [260, 34],
+    "anchor_from": "top_right",
+    "anchor_to": "top_right",
+    "offset": [-5, 24],
+    "layer": 200,
+    "propagate_alpha": true,
+    "$toast_trigger": "$actionbar_text",
+    "visible": "($toast_trigger = 'egac.toast')",
+    "anims": ["@hud.egac_toast_wait"],
+    "controls": [
+      {
+        "icon": {
+          "type": "image",
+          "texture": "textures/items/apple_golden",
+          "size": [26, 26],
+          "anchor_from": "left_middle",
+          "anchor_to": "left_middle",
+          "offset": [4, 0],
+          "layer": 1
+        }
+      },
+      {
+        "title": {
+          "type": "label",
+          "text": "advancements.ench_golden_apple_crafting.overlord.title",
+          "localize": true,
+          "color": [1.0, 1.0, 1.0],
+          "text_alignment": "left",
+          "shadow": true,
+          "anchor_from": "left_middle",
+          "anchor_to": "left_middle",
+          "offset": [34, -6],
+          "layer": 1
+        }
+      },
+      {
+        "description": {
+          "type": "label",
+          "text": "advancements.ench_golden_apple_crafting.overlord.description",
+          "localize": true,
+          "color": [0.7, 0.7, 0.7],
+          "text_alignment": "left",
+          "shadow": true,
+          "anchor_from": "left_middle",
+          "anchor_to": "left_middle",
+          "offset": [34, 6],
+          "layer": 1
+        }
+      }
+    ]
+  },
+
+  "egac_toast_factory": {
+    "type": "panel",
+    "factory": {
+      "name": "hud_actionbar_text_factory",
+      "control_ids": {
+        "hud_actionbar_text": "egac_toast@hud.egac_toast"
+      }
+    }
+  },
+
+  "root_panel": {
+    "modifications": [
+      {
+        "array_name": "controls",
+        "operation": "insert_back",
+        "value": {
+          "egac_toast_factory@hud.egac_toast_factory": {}
+        }
+      }
+    ]
+  },
+
+  "hud_actionbar_text/actionbar_message": {
+    "$atext": "$actionbar_text",
+    "visible": "(not ($atext = 'egac.toast'))"
+  }
+}

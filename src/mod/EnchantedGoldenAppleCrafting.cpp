@@ -8,7 +8,7 @@
 #include "ll/api/service/Bedrock.h"
 
 #include "mc/deps/shared_types/legacy/LevelSoundEvent.h"
-#include "mc/network/packet/ToastRequestPacket.h"
+#include "mc/network/packet/SetTitlePacket.h"
 #include "mc/world/actor/player/Player.h"
 #include "mc/world/item/ItemStack.h"
 #include "mc/world/level/Level.h"
@@ -84,8 +84,9 @@ void grantAchievement(Player& player) {
 
     logger.info("Player {} earned the achievement", player.getRealName());
 
-    // 1) 原生成就 toast（26.60 的 ToastRequestPacket 直接支持 (title, content) 构造）
-    ToastRequestPacket("君临天下", "获得附魔金苹果").sendTo(player);
+    // 1) 成就弹窗：把 actionbar 设为触发标记，RP 的 ui/hud_screen.json 会渲染成
+    //    右上角弹窗（金苹果图标 + 标题 + 描述）
+    SetTitlePacket(SetTitlePacketPayload::TitleType::Actionbar, "egac.toast", std::nullopt).sendTo(player);
 
     // 2) 聊天栏全服广播（按每个玩家自己的语言翻译，文件在 lang/<locale>.json）
     const std::string achieverName = player.getRealName();
