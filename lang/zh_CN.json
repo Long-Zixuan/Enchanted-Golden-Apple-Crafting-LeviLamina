@@ -1,3 +1,5 @@
 {
-  "ench_golden_apple_crafting.chat.achievement": "{} 获得成就「君临天下」"
+  "ench_golden_apple_crafting.chat.achievement": "{} 获得成就「君临天下」",
+  "ench_golden_apple_crafting.toast.title": "\uE10A 君临天下",
+  "ench_golden_apple_crafting.toast.content": "获得附魔金苹果"
 }

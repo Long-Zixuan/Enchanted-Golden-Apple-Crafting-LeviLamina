@@ -1,3 +1,5 @@
 {
-  "ench_golden_apple_crafting.chat.achievement": "{} 獲得成就「太強大」"
+  "ench_golden_apple_crafting.chat.achievement": "{} 獲得成就「太強大」",
+  "ench_golden_apple_crafting.toast.title": "\uE10A 太強大",
+  "ench_golden_apple_crafting.toast.content": "獲得附魔金蘋果"
 }

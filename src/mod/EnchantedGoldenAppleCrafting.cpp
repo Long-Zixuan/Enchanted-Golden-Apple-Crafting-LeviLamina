@@ -84,8 +84,16 @@ void grantAchievement(Player& player) {
 
     logger.info("Player {} earned the achievement", player.getRealName());
 
-    // 1) 原生成就 toast；\uE10A 是游戏内置的"工作台"字形（PUA 图标）
-    ToastRequestPacket("\uE10A 君临天下", "获得附魔金苹果").sendTo(player);
+    // 1) 原生成就 toast（标题/内容按玩家语言 i18n；\uE10A 是游戏内置"工作台"字形）
+    const std::string toastTitle = std::string(ll::i18n::getInstance().get(
+        "ench_golden_apple_crafting.toast.title",
+        player.getLocaleCode()
+    ));
+    const std::string toastContent = std::string(ll::i18n::getInstance().get(
+        "ench_golden_apple_crafting.toast.content",
+        player.getLocaleCode()
+    ));
+    ToastRequestPacket(toastTitle, toastContent).sendTo(player);
 
     // 2) 聊天栏全服广播（按每个玩家自己的语言翻译，文件在 lang/<locale>.json）
     const std::string achieverName = player.getRealName();

@@ -1,3 +1,5 @@
 {
-  "ench_golden_apple_crafting.chat.achievement": "{} has earned the achievement \"Overpowered\""
+  "ench_golden_apple_crafting.chat.achievement": "{} has earned the achievement \"Overpowered\"",
+  "ench_golden_apple_crafting.toast.title": "\uE10A Overpowered",
+  "ench_golden_apple_crafting.toast.content": "Obtain an Enchanted Golden Apple"
 }
